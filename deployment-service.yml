@@ -81,7 +81,7 @@ spec:
       serviceAccountName: default
       containers:
         - name: server
-          image: shaikmustafa77/checkoutservice:latest
+          image: arvindchary54/checkoutservice:latest
           ports:
           - containerPort: 5050
           readinessProbe:
