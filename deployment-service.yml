@@ -28,7 +28,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: shaikmustafa77/emailservice:latest
+        image: arvindchary54/emailservice:latest
         ports:
         - containerPort: 8080
         env:
